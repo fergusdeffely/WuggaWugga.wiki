@@ -8,5 +8,5 @@ The data defining each level will contain a list of assistants that are availabl
 
 When the user clicks on one of the AssistantUIButtons an appropriate Assistant object is created and this is stored in the Session object, where it is housed in a pygame.sprite.GroupSingle. At this stage in the game, the user will see a shadow of what the assistant will look like when it is placed on the level - but importantly, it hasn't been placed on the level yet.
 
-When the user has found a position for the assistant, they click to place it into the level. When this happens, the Assistant object is added to a pygame.sprite.Group stored in the Level object. And from there it will be drawn until (maybe TODO: it's position is changed or) the level ends/restarts/etc. The 
+When the user has found a position for the assistant, they click to place it into the level. When this happens, the Assistant object is added to a pygame.sprite.Group stored in the Level object. And from there it will be drawn until (maybe TODO: it's position is changed or) the level ends/restarts/etc. 
 
